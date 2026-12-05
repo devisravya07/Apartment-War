@@ -1,0 +1,2 @@
+<c:if test="${not empty error}"><p class="error"><c:out value="${error}"/></p></c:if>
+<c:if test="${not empty success}"><p class="success"><c:out value="${success}"/></p></c:if>
